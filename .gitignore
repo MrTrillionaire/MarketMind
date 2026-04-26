@@ -1,0 +1,22 @@
+# Secret keys — NEVER upload
+.env
+
+# Python virtual environment — huge folder, not needed
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter (if ever used)
+.ipynb_checkpoints/
